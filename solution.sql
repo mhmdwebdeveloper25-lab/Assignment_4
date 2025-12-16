@@ -77,3 +77,20 @@ VALUES (1, 1, "A+"),
        (3, 3,"O-"),
        (4, 4,"AB+"),
        (5, 5,"A-");
+
+-- Part 4
+-- Task 8
+-- 1-
+SELECT students.student_name, health_records.blood_group
+FROM health_records INNER JOIN students
+ON health_records.student_id = students.student_id;
+
+-- 2-
+SELECT students.student_name, health_records.blood_group, courses.course_name
+FROM students
+INNER JOIN health_records
+	ON health_records.student_id = students.student_id
+INNER JOIN enrollments
+	ON enrollments.student_id = students.student_id
+INNER JOIN courses
+	ON enrollments.course_id = courses.course_id;
