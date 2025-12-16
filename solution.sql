@@ -17,3 +17,9 @@ CREATE TABLE courses(
     dept_id INT,
     FOREIGN KEY (dept_id) REFERENCES departments (dept_id)
 );
+
+-- Task 4
+CREATE TABLE students(
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(50) NOT NULL
+);
