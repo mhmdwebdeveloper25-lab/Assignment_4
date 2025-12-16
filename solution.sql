@@ -32,3 +32,11 @@ CREATE TABLE enrollments(
     FOREIGN KEY (student_id) REFERENCES students (student_id) ON DELETE CASCADE,
     FOREIGN KEY (course_id) REFERENCES courses (course_id) ON DELETE CASCADE
 );
+
+-- Task 6
+CREATE TABLE health_records(
+    record_id INT PRIMARY KEY,
+    student_id INT,
+    blood_group VARCHAR(3),
+    FOREIGN KEY (student_id) REFERENCES students (student_id) ON DELETE CASCADE
+);
