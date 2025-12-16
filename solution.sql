@@ -102,3 +102,11 @@ LEFT JOIN enrollments
     ON enrollments.student_id = students.student_id
 LEFT JOIN courses
     ON enrollments.course_id = courses.course_id;
+
+-- Task 10
+SELECT students.student_name, courses.course_name
+FROM students
+RIGHT JOIN enrollments
+    ON enrollments.student_id = students.student_id
+RIGHT JOIN courses
+    ON enrollments.course_id = courses.course_id;
