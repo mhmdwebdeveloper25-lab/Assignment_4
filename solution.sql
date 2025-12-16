@@ -8,3 +8,12 @@ CREATE TABLE departments(
     dept_id INT PRIMARY KEY,
     dept_name VARCHAR(30) NOT NULL
 );
+
+-- Task 3
+CREATE TABLE courses(
+    course_id INT PRIMARY KEY,
+    course_name VARCHAR(30) NOT NULL,
+    credits INT NOT NULL DEFAULT 3,
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES departments (dept_id)
+);
