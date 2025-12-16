@@ -40,3 +40,40 @@ CREATE TABLE health_records(
     blood_group VARCHAR(3),
     FOREIGN KEY (student_id) REFERENCES students (student_id) ON DELETE CASCADE
 );
+
+-- Part 3
+-- Task 7
+INSERT INTO departments
+VALUES (1, "computer science"),
+       (2, "mathematics"),
+       (3, "physics");
+
+INSERT INTO courses
+VALUES (1, "database systems", 4, 1),
+       (2, "algorithms", 3, 1),
+       (3, "calculus", 4, 2),
+       (4, "quantum mechanics", 5, 3);
+
+INSERT INTO students
+VALUES (1, "alice"),
+       (2, "bob"),
+       (3, "charlie"),
+       (4, "samy"),
+       (5, "eva");
+
+INSERT INTO enrollments
+VALUES (1, 1, 1),
+       (2, 1, 2),
+       (3, 2, 1),
+       (4, 3, 2),
+       (5, 3, 3),
+       (6, 4, 3),
+       (7, 4, 4),
+       (8, 5, NULL);
+
+INSERT INTO health_records
+VALUES (1, 1, "A+"),
+       (2, 2,"B+"),
+       (3, 3,"O-"),
+       (4, 4,"AB+"),
+       (5, 5,"A-");
