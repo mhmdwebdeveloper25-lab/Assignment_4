@@ -94,3 +94,11 @@ INNER JOIN enrollments
 	ON enrollments.student_id = students.student_id
 INNER JOIN courses
 	ON enrollments.course_id = courses.course_id;
+
+-- Task 9
+SELECT students.student_name, courses.course_name
+FROM students
+LEFT JOIN enrollments
+    ON enrollments.student_id = students.student_id
+LEFT JOIN courses
+    ON enrollments.course_id = courses.course_id;
