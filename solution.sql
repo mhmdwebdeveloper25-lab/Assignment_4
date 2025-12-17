@@ -110,3 +110,29 @@ RIGHT JOIN enrollments
     ON enrollments.student_id = students.student_id
 RIGHT JOIN courses
     ON enrollments.course_id = courses.course_id;
+
+-- Task 11
+DELETE FROM departments
+WHERE dept_id = 3;
+
+-- Task 12
+DELETE FROM students
+WHERE student_id = 1;
+
+-- Part 5
+-- Task 15
+SELECT COUNT(student_id) AS total_num_students
+FROM students;
+
+SELECT AVG(credits) AS average_credits
+FROM courses;
+
+SELECT MAX(credits) AS maximum_credit
+FROM courses;
+
+SELECT MIN(credits) AS minimum_credit
+FROM courses;
+
+SELECT COUNT(student_id)
+FROM health_records
+WHERE blood_group = "A+";
