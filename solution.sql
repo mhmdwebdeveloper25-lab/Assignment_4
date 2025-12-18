@@ -15,7 +15,7 @@ CREATE TABLE courses(
     course_name VARCHAR(30) NOT NULL,
     credits INT NOT NULL DEFAULT 3,
     dept_id INT,
-    FOREIGN KEY (dept_id) REFERENCES departments (dept_id)
+    FOREIGN KEY (dept_id) REFERENCES departments (dept_id) ON DELETE CASCADE
 );
 
 -- Task 4
@@ -114,10 +114,16 @@ RIGHT JOIN courses
 -- Task 11
 DELETE FROM departments
 WHERE dept_id = 3;
+-- department with id = 3 will be deleted
+-- then courses with dept_id = 3 is deleted also
+-- then enrollments with course_id that is deleted is also deleted
 
 -- Task 12
 DELETE FROM students
 WHERE student_id = 1;
+-- student with id = 1 will be deleted
+-- then health_records with student_id = 1 is deleted also
+-- then enrollments with student_id that is deleted is also deleted
 
 -- Part 5
 -- Task 15
